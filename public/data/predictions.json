@@ -1,6 +1,6 @@
 {
   "title": "L'Oracle",
-  "updated_at": "2026-11-30T19:35:59.179Z",
+  "updated_at": "2026-12-02T03:43:08.208Z",
   "predictions": [
     {
       "category": "crypto",
@@ -15974,7 +15974,16 @@
       },
       "id": "marches-2026-11-09-6df4d5",
       "reasoning": "Sur trois mois, S&P 500 bouge d'environ 0.9 % par jour. Partant de 7 525 points, atteindre 7 600 en 21 jours correspond à cette probabilité, sans supposer de tendance.",
-      "hash": "1a957bb11d7f9f72"
+      "hash": "1a957bb11d7f9f72",
+      "result": {
+        "resolved_at": "2026-12-02T03:43:07.747Z",
+        "outcome": "loss",
+        "hit": 0,
+        "actual": 7345,
+        "actual_label": "7 345 points",
+        "evidence_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1795384800&period2=1796767200&interval=1d",
+        "measured_at": "2026-11-30T14:30:00.000Z"
+      }
     },
     {
       "category": "marches",
@@ -16049,7 +16058,16 @@
       },
       "id": "marches-2026-11-09-8f0f15",
       "reasoning": "Sur trois mois, cours de l'or (once) bouge d'environ 1.3 % par jour. Partant de 4 120 dollars, atteindre 4 200 en 21 jours correspond à cette probabilité, sans supposer de tendance.",
-      "hash": "e9286b81a0948129"
+      "hash": "e9286b81a0948129",
+      "result": {
+        "resolved_at": "2026-12-02T03:43:07.747Z",
+        "outcome": "loss",
+        "hit": 0,
+        "actual": 3628,
+        "actual_label": "3 628 dollars",
+        "evidence_url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=1795384800&period2=1796767200&interval=1d",
+        "measured_at": "2026-12-01T05:00:00.000Z"
+      }
     },
     {
       "category": "marches",
@@ -16124,7 +16142,16 @@
       },
       "id": "marches-2026-11-09-bddf56",
       "reasoning": "Sur trois mois, taux euro / dollar bouge d'environ 0.3 % par jour. Partant de 1,1200 dollars, atteindre 1,1200 en 21 jours correspond à cette probabilité, sans supposer de tendance.",
-      "hash": "f6ceb98dae1e0920"
+      "hash": "f6ceb98dae1e0920",
+      "result": {
+        "resolved_at": "2026-12-02T03:43:07.747Z",
+        "outcome": "loss",
+        "hit": 0,
+        "actual": 1.0883,
+        "actual_label": "1,0883 dollars",
+        "evidence_url": "https://query1.finance.yahoo.com/v8/finance/chart/EURUSD%3DX?period1=1795384800&period2=1796767200&interval=1d",
+        "measured_at": "2026-12-01T00:00:00.000Z"
+      }
     },
     {
       "category": "economie",
@@ -16199,7 +16226,16 @@
       },
       "id": "economie-2026-11-09-abb6e8",
       "reasoning": "Le taux à 30 ans des États-Unis tourne autour de 5,27 %. Au vu de ses variations quotidiennes récentes, atteindre 5,30 % d'ici 21 jours correspond à cette probabilité, sans supposer de tendance.",
-      "hash": "bc131fdd0e7de97d"
+      "hash": "bc131fdd0e7de97d",
+      "result": {
+        "resolved_at": "2026-12-02T03:43:07.747Z",
+        "outcome": "win",
+        "hit": 1,
+        "actual": 5.3,
+        "actual_label": "5,30 %",
+        "evidence_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETYX?period1=1795384800&period2=1796767200&interval=1d",
+        "measured_at": "2026-11-30T13:20:00.000Z"
+      }
     },
     {
       "category": "crypto",
@@ -17251,7 +17287,16 @@
       },
       "id": "marches-2026-11-23-dba8d3",
       "reasoning": "Sur trois mois, CAC 40 bouge d'environ 0.9 % par jour. Partant de 8 050 points, atteindre 7 950 en 7 jours correspond à cette probabilité, sans supposer de tendance.",
-      "hash": "a734cbd8ba0ef02a"
+      "hash": "a734cbd8ba0ef02a",
+      "result": {
+        "resolved_at": "2026-12-02T03:43:07.747Z",
+        "outcome": "win",
+        "hit": 1,
+        "actual": 8218,
+        "actual_label": "8 218 points",
+        "evidence_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EFCHI?period1=1795384800&period2=1796767200&interval=1d",
+        "measured_at": "2026-12-01T08:00:00.000Z"
+      }
     },
     {
       "category": "marches",
@@ -17317,7 +17362,16 @@
       },
       "id": "marches-2026-11-23-7ff721",
       "reasoning": "Sur trois mois, Nasdaq Composite bouge d'environ 1.7 % par jour. Partant de 24 150 points, atteindre 23 700 en 7 jours correspond à cette probabilité, sans supposer de tendance.",
-      "hash": "6d1073e0a95ba1d8"
+      "hash": "6d1073e0a95ba1d8",
+      "result": {
+        "resolved_at": "2026-12-02T03:43:07.747Z",
+        "outcome": "win",
+        "hit": 1,
+        "actual": 24479,
+        "actual_label": "24 479 points",
+        "evidence_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?period1=1795384800&period2=1796767200&interval=1d",
+        "measured_at": "2026-11-30T14:30:00.000Z"
+      }
     },
     {
       "category": "marches",
@@ -17383,7 +17437,16 @@
       },
       "id": "marches-2026-11-23-79c2ba",
       "reasoning": "Sur trois mois, baril de pétrole WTI bouge d'environ 2.9 % par jour. Partant de 81 dollars, atteindre 79 en 7 jours correspond à cette probabilité, sans supposer de tendance.",
-      "hash": "feadf2e71430ec07"
+      "hash": "feadf2e71430ec07",
+      "result": {
+        "resolved_at": "2026-12-02T03:43:07.747Z",
+        "outcome": "win",
+        "hit": 1,
+        "actual": 86,
+        "actual_label": "86 dollars",
+        "evidence_url": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?period1=1795384800&period2=1796767200&interval=1d",
+        "measured_at": "2026-12-01T05:00:00.000Z"
+      }
     },
     {
       "category": "marches",
