@@ -1,6 +1,6 @@
 {
   "title": "L'Oracle",
-  "updated_at": "2026-12-03T08:23:14.649Z",
+  "updated_at": "2026-12-04T15:27:46.769Z",
   "predictions": [
     {
       "category": "crypto",
@@ -17539,7 +17539,16 @@
       },
       "id": "economie-2026-11-23-c349de",
       "reasoning": "Le taux à 10 ans des États-Unis tourne autour de 4,94 %. Au vu de ses variations quotidiennes récentes, atteindre 4,90 % d'ici 10 jours correspond à cette probabilité, sans supposer de tendance.",
-      "hash": "45b681a151580e83"
+      "hash": "45b681a151580e83",
+      "result": {
+        "resolved_at": "2026-12-04T15:27:46.323Z",
+        "outcome": "win",
+        "hit": 1,
+        "actual": 5.08,
+        "actual_label": "5,08 %",
+        "evidence_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?period1=1795644000&period2=1797026400&interval=1d",
+        "measured_at": "2026-12-03T13:20:00.000Z"
+      }
     },
     {
       "category": "economie",
@@ -17789,7 +17798,16 @@
       },
       "id": "meteo-2026-11-30-6cc9ab",
       "reasoning": "Sur 31 scénarios météo, la température max à Paris le 3 decembre 2026 se situe surtout autour de 10 °C (de 8 à 11 °C). La part de scénarios atteignant 9,5 °C donne cette probabilité.",
-      "hash": "9f75391a8f2837fe"
+      "hash": "9f75391a8f2837fe",
+      "result": {
+        "resolved_at": "2026-12-04T15:27:46.323Z",
+        "outcome": "win",
+        "hit": 1,
+        "actual": 11,
+        "actual_label": "11.0 °C",
+        "evidence_url": "https://api.open-meteo.com/v1/forecast?latitude=48.85&longitude=2.35&daily=temperature_2m_max&past_days=10&forecast_days=1&timezone=Europe%2FParis",
+        "measured_at": "2026-12-04T15:27:46.663Z"
+      }
     },
     {
       "category": "meteo",
@@ -17820,7 +17838,16 @@
       },
       "id": "meteo-2026-11-30-5348c2",
       "reasoning": "Sur 31 scénarios météo, la température max à Marseille le 3 decembre 2026 se situe surtout autour de 13 °C (de 11 à 14 °C). La part de scénarios atteignant 12,5 °C donne cette probabilité.",
-      "hash": "a9a9ddc3f07a5050"
+      "hash": "a9a9ddc3f07a5050",
+      "result": {
+        "resolved_at": "2026-12-04T15:27:46.323Z",
+        "outcome": "win",
+        "hit": 1,
+        "actual": 15.5,
+        "actual_label": "15.5 °C",
+        "evidence_url": "https://api.open-meteo.com/v1/forecast?latitude=43.3&longitude=5.37&daily=temperature_2m_max&past_days=10&forecast_days=1&timezone=Europe%2FParis",
+        "measured_at": "2026-12-04T15:27:46.699Z"
+      }
     },
     {
       "category": "meteo",
@@ -17851,7 +17878,16 @@
       },
       "id": "meteo-2026-11-30-00f1f9",
       "reasoning": "Sur 31 scénarios météo, la température max à Lille le 3 decembre 2026 se situe surtout autour de 9 °C (de 7 à 10 °C). La part de scénarios atteignant 9,0 °C donne cette probabilité.",
-      "hash": "7de4e1e6fbd7da2a"
+      "hash": "7de4e1e6fbd7da2a",
+      "result": {
+        "resolved_at": "2026-12-04T15:27:46.323Z",
+        "outcome": "win",
+        "hit": 1,
+        "actual": 9,
+        "actual_label": "9.0 °C",
+        "evidence_url": "https://api.open-meteo.com/v1/forecast?latitude=50.63&longitude=3.06&daily=temperature_2m_max&past_days=10&forecast_days=1&timezone=Europe%2FParis",
+        "measured_at": "2026-12-04T15:27:46.733Z"
+      }
     },
     {
       "category": "meteo",
@@ -17882,7 +17918,16 @@
       },
       "id": "meteo-2026-11-30-103d4d",
       "reasoning": "Sur 31 scénarios météo, la température max à Bordeaux le 3 decembre 2026 se situe surtout autour de 14 °C (de 10 à 16 °C). La part de scénarios atteignant 13,5 °C donne cette probabilité.",
-      "hash": "2c961df2fd1dac16"
+      "hash": "2c961df2fd1dac16",
+      "result": {
+        "resolved_at": "2026-12-04T15:27:46.323Z",
+        "outcome": "loss",
+        "hit": 0,
+        "actual": 12.3,
+        "actual_label": "12.3 °C",
+        "evidence_url": "https://api.open-meteo.com/v1/forecast?latitude=44.84&longitude=-0.58&daily=temperature_2m_max&past_days=10&forecast_days=1&timezone=Europe%2FParis",
+        "measured_at": "2026-12-04T15:27:46.769Z"
+      }
     },
     {
       "category": "marches",
