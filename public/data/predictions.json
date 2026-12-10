@@ -1,6 +1,6 @@
 {
   "title": "L'Oracle",
-  "updated_at": "2026-12-08T19:09:39.455Z",
+  "updated_at": "2026-12-10T23:37:58.660Z",
   "predictions": [
     {
       "category": "crypto",
@@ -17675,7 +17675,16 @@
       },
       "id": "crypto-2026-11-30-af8456",
       "reasoning": "Sur 90 jours, le BTC bouge d'environ 2.1 % par jour. Partant de 58 056 $, atteindre 57 000 $ en 10 jours correspond à cette probabilité selon une marche aléatoire sans tendance supposée.",
-      "hash": "4a865123db26c8de"
+      "hash": "4a865123db26c8de",
+      "result": {
+        "resolved_at": "2026-12-10T23:37:53.136Z",
+        "outcome": "loss",
+        "hit": 0,
+        "actual": 50425.16,
+        "actual_label": "50 425 $",
+        "evidence_url": "https://api.coingecko.com/api/v3/coins/bitcoin/market_chart/range?vs_currency=usd&from=1796731200&to=1796990400",
+        "measured_at": "2026-12-10T00:00:00.000Z"
+      }
     },
     {
       "category": "crypto",
@@ -17768,7 +17777,16 @@
       },
       "id": "crypto-2026-11-30-64e0a3",
       "reasoning": "Sur 90 jours, le ETH bouge d'environ 2.6 % par jour. Partant de 1 625 $, atteindre 1 600 $ en 10 jours correspond à cette probabilité selon une marche aléatoire sans tendance supposée.",
-      "hash": "53adc41bfd31f9b4"
+      "hash": "53adc41bfd31f9b4",
+      "result": {
+        "resolved_at": "2026-12-10T23:37:53.136Z",
+        "outcome": "loss",
+        "hit": 0,
+        "actual": 1510,
+        "actual_label": "1 510 $",
+        "evidence_url": "https://api.coingecko.com/api/v3/coins/ethereum/market_chart/range?vs_currency=usd&from=1796731200&to=1796990400",
+        "measured_at": "2026-12-10T00:00:00.000Z"
+      }
     },
     {
       "category": "crypto",
@@ -17799,7 +17817,16 @@
       },
       "id": "crypto-2026-11-30-b798f1",
       "reasoning": "Sur 90 jours, le SOL bouge d'environ 3.0 % par jour. Partant de 70 $, atteindre 68 $ en 10 jours correspond à cette probabilité selon une marche aléatoire sans tendance supposée.",
-      "hash": "6126b0730c3e69c1"
+      "hash": "6126b0730c3e69c1",
+      "result": {
+        "resolved_at": "2026-12-10T23:37:53.136Z",
+        "outcome": "loss",
+        "hit": 0,
+        "actual": 62.36,
+        "actual_label": "62 $",
+        "evidence_url": "https://api.coingecko.com/api/v3/coins/solana/market_chart/range?vs_currency=usd&from=1796731200&to=1796990400",
+        "measured_at": "2026-12-10T00:00:00.000Z"
+      }
     },
     {
       "category": "crypto",
@@ -18248,7 +18275,16 @@
       },
       "id": "economie-2026-11-30-e0c38b",
       "reasoning": "Le taux à 10 ans des États-Unis tourne autour de 4,93 %. Au vu de ses variations quotidiennes récentes, atteindre 4,85 % d'ici 10 jours correspond à cette probabilité, sans supposer de tendance.",
-      "hash": "8d16ea6e21eb2a06"
+      "hash": "8d16ea6e21eb2a06",
+      "result": {
+        "resolved_at": "2026-12-10T23:37:53.136Z",
+        "outcome": "win",
+        "hit": 1,
+        "actual": 4.93,
+        "actual_label": "4,93 %",
+        "evidence_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?period1=1796248800&period2=1797631200&interval=1d",
+        "measured_at": "2026-12-10T13:20:00.000Z"
+      }
     },
     {
       "category": "economie",
@@ -18498,7 +18534,16 @@
       },
       "id": "meteo-2026-12-07-1514a4",
       "reasoning": "Sur 31 scénarios météo, la température max à Paris le 10 decembre 2026 se situe surtout autour de 12 °C (de 11 à 13 °C). La part de scénarios atteignant 12,0 °C donne cette probabilité.",
-      "hash": "c7a4e6bf65857405"
+      "hash": "c7a4e6bf65857405",
+      "result": {
+        "resolved_at": "2026-12-10T23:37:53.136Z",
+        "outcome": "win",
+        "hit": 1,
+        "actual": 12.3,
+        "actual_label": "12.3 °C",
+        "evidence_url": "https://api.open-meteo.com/v1/forecast?latitude=48.85&longitude=2.35&daily=temperature_2m_max&past_days=10&forecast_days=1&timezone=Europe%2FParis",
+        "measured_at": "2026-12-10T23:37:58.554Z"
+      }
     },
     {
       "category": "meteo",
@@ -18529,7 +18574,16 @@
       },
       "id": "meteo-2026-12-07-6b6e08",
       "reasoning": "Sur 31 scénarios météo, la température max à Marseille le 10 decembre 2026 se situe surtout autour de 15 °C (de 13 à 16 °C). La part de scénarios atteignant 15,0 °C donne cette probabilité.",
-      "hash": "49f9ab38635227f6"
+      "hash": "49f9ab38635227f6",
+      "result": {
+        "resolved_at": "2026-12-10T23:37:53.136Z",
+        "outcome": "win",
+        "hit": 1,
+        "actual": 15.2,
+        "actual_label": "15.2 °C",
+        "evidence_url": "https://api.open-meteo.com/v1/forecast?latitude=43.3&longitude=5.37&daily=temperature_2m_max&past_days=10&forecast_days=1&timezone=Europe%2FParis",
+        "measured_at": "2026-12-10T23:37:58.590Z"
+      }
     },
     {
       "category": "meteo",
@@ -18560,7 +18614,16 @@
       },
       "id": "meteo-2026-12-07-9d7c36",
       "reasoning": "Sur 31 scénarios météo, la température max à Lille le 10 decembre 2026 se situe surtout autour de 12 °C (de 10 à 13 °C). La part de scénarios atteignant 11,5 °C donne cette probabilité.",
-      "hash": "3777854a0ac337a1"
+      "hash": "3777854a0ac337a1",
+      "result": {
+        "resolved_at": "2026-12-10T23:37:53.136Z",
+        "outcome": "win",
+        "hit": 1,
+        "actual": 12.4,
+        "actual_label": "12.4 °C",
+        "evidence_url": "https://api.open-meteo.com/v1/forecast?latitude=50.63&longitude=3.06&daily=temperature_2m_max&past_days=10&forecast_days=1&timezone=Europe%2FParis",
+        "measured_at": "2026-12-10T23:37:58.625Z"
+      }
     },
     {
       "category": "meteo",
@@ -18591,7 +18654,16 @@
       },
       "id": "meteo-2026-12-07-a20d55",
       "reasoning": "Sur 31 scénarios météo, la température max à Bordeaux le 10 decembre 2026 se situe surtout autour de 14 °C (de 12 à 15 °C). La part de scénarios atteignant 13,5 °C donne cette probabilité.",
-      "hash": "9bcaded984739f2d"
+      "hash": "9bcaded984739f2d",
+      "result": {
+        "resolved_at": "2026-12-10T23:37:53.136Z",
+        "outcome": "win",
+        "hit": 1,
+        "actual": 13.9,
+        "actual_label": "13.9 °C",
+        "evidence_url": "https://api.open-meteo.com/v1/forecast?latitude=44.84&longitude=-0.58&daily=temperature_2m_max&past_days=10&forecast_days=1&timezone=Europe%2FParis",
+        "measured_at": "2026-12-10T23:37:58.659Z"
+      }
     },
     {
       "category": "marches",
