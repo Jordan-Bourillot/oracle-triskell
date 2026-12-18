@@ -1,6 +1,6 @@
 {
   "title": "L'Oracle",
-  "updated_at": "2026-12-17T13:51:50.362Z",
+  "updated_at": "2026-12-18T13:28:33.625Z",
   "predictions": [
     {
       "category": "crypto",
@@ -19011,7 +19011,16 @@
       },
       "id": "economie-2026-12-07-51b5bc",
       "reasoning": "Le taux à 10 ans des États-Unis tourne autour de 5,01 %. Au vu de ses variations quotidiennes récentes, atteindre 4,95 % d'ici 10 jours correspond à cette probabilité, sans supposer de tendance.",
-      "hash": "9019e554ea0960cd"
+      "hash": "9019e554ea0960cd",
+      "result": {
+        "resolved_at": "2026-12-18T13:28:33.452Z",
+        "outcome": "win",
+        "hit": 1,
+        "actual": 4.97,
+        "actual_label": "4,97 %",
+        "evidence_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?period1=1796853600&period2=1798236000&interval=1d",
+        "measured_at": "2026-12-17T13:20:00.000Z"
+      }
     },
     {
       "category": "economie",
