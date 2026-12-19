@@ -1,6 +1,6 @@
 {
   "title": "L'Oracle",
-  "updated_at": "2026-12-18T13:28:33.625Z",
+  "updated_at": "2026-12-19T12:50:43.546Z",
   "predictions": [
     {
       "category": "crypto",
@@ -19270,7 +19270,16 @@
       },
       "id": "meteo-2026-12-15-6700b4",
       "reasoning": "Sur 31 scénarios météo, la température max à Paris le 18 decembre 2026 se situe surtout autour de 10 °C (de 9 à 12 °C). La part de scénarios atteignant 10,0 °C donne cette probabilité.",
-      "hash": "79c0bf904a584132"
+      "hash": "79c0bf904a584132",
+      "result": {
+        "resolved_at": "2026-12-19T12:50:43.132Z",
+        "outcome": "win",
+        "hit": 1,
+        "actual": 11.1,
+        "actual_label": "11.1 °C",
+        "evidence_url": "https://api.open-meteo.com/v1/forecast?latitude=48.85&longitude=2.35&daily=temperature_2m_max&past_days=10&forecast_days=1&timezone=Europe%2FParis",
+        "measured_at": "2026-12-19T12:50:43.454Z"
+      }
     },
     {
       "category": "meteo",
@@ -19301,7 +19310,16 @@
       },
       "id": "meteo-2026-12-15-f0222d",
       "reasoning": "Sur 31 scénarios météo, la température max à Marseille le 18 decembre 2026 se situe surtout autour de 14 °C (de 13 à 15 °C). La part de scénarios atteignant 14,0 °C donne cette probabilité.",
-      "hash": "4ec1405382c65f00"
+      "hash": "4ec1405382c65f00",
+      "result": {
+        "resolved_at": "2026-12-19T12:50:43.132Z",
+        "outcome": "win",
+        "hit": 1,
+        "actual": 14.9,
+        "actual_label": "14.9 °C",
+        "evidence_url": "https://api.open-meteo.com/v1/forecast?latitude=43.3&longitude=5.37&daily=temperature_2m_max&past_days=10&forecast_days=1&timezone=Europe%2FParis",
+        "measured_at": "2026-12-19T12:50:43.485Z"
+      }
     },
     {
       "category": "meteo",
@@ -19332,7 +19350,16 @@
       },
       "id": "meteo-2026-12-15-b65398",
       "reasoning": "Sur 31 scénarios météo, la température max à Lille le 18 decembre 2026 se situe surtout autour de 10 °C (de 8 à 11 °C). La part de scénarios atteignant 9,5 °C donne cette probabilité.",
-      "hash": "7ded3149d9139f6c"
+      "hash": "7ded3149d9139f6c",
+      "result": {
+        "resolved_at": "2026-12-19T12:50:43.132Z",
+        "outcome": "win",
+        "hit": 1,
+        "actual": 11,
+        "actual_label": "11.0 °C",
+        "evidence_url": "https://api.open-meteo.com/v1/forecast?latitude=50.63&longitude=3.06&daily=temperature_2m_max&past_days=10&forecast_days=1&timezone=Europe%2FParis",
+        "measured_at": "2026-12-19T12:50:43.516Z"
+      }
     },
     {
       "category": "meteo",
@@ -19363,7 +19390,16 @@
       },
       "id": "meteo-2026-12-15-f22e48",
       "reasoning": "Sur 31 scénarios météo, la température max à Bordeaux le 18 decembre 2026 se situe surtout autour de 12 °C (de 10 à 14 °C). La part de scénarios atteignant 12,0 °C donne cette probabilité.",
-      "hash": "6ef0e73a329b1326"
+      "hash": "6ef0e73a329b1326",
+      "result": {
+        "resolved_at": "2026-12-19T12:50:43.132Z",
+        "outcome": "win",
+        "hit": 1,
+        "actual": 12.1,
+        "actual_label": "12.1 °C",
+        "evidence_url": "https://api.open-meteo.com/v1/forecast?latitude=44.84&longitude=-0.58&daily=temperature_2m_max&past_days=10&forecast_days=1&timezone=Europe%2FParis",
+        "measured_at": "2026-12-19T12:50:43.546Z"
+      }
     },
     {
       "category": "marches",
