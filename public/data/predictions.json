@@ -1,6 +1,6 @@
 {
   "title": "L'Oracle",
-  "updated_at": "2026-12-21T15:55:27.272Z",
+  "updated_at": "2026-12-22T14:41:00.402Z",
   "predictions": [
     {
       "category": "crypto",
@@ -18182,7 +18182,16 @@
       },
       "id": "marches-2026-11-30-72f3fc",
       "reasoning": "Sur trois mois, S&P 500 bouge d'environ 1.3 % par jour. Partant de 7 350 points, atteindre 7 450 en 21 jours correspond à cette probabilité, sans supposer de tendance.",
-      "hash": "c6632ea1302f1e43"
+      "hash": "c6632ea1302f1e43",
+      "result": {
+        "resolved_at": "2026-12-22T14:40:59.802Z",
+        "outcome": "loss",
+        "hit": 0,
+        "actual": 7349,
+        "actual_label": "7 349 points",
+        "evidence_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1797199200&period2=1798581600&interval=1d",
+        "measured_at": "2026-12-21T14:30:00.000Z"
+      }
     },
     {
       "category": "marches",
@@ -18257,7 +18266,16 @@
       },
       "id": "marches-2026-11-30-e38724",
       "reasoning": "Sur trois mois, cours de l'or (once) bouge d'environ 1.6 % par jour. Partant de 3 660 dollars, atteindre 3 720 en 21 jours correspond à cette probabilité, sans supposer de tendance.",
-      "hash": "4bd75003fee4da79"
+      "hash": "4bd75003fee4da79",
+      "result": {
+        "resolved_at": "2026-12-22T14:40:59.802Z",
+        "outcome": "loss",
+        "hit": 0,
+        "actual": 3613,
+        "actual_label": "3 613 dollars",
+        "evidence_url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=1797199200&period2=1798581600&interval=1d",
+        "measured_at": "2026-12-22T05:00:00.000Z"
+      }
     },
     {
       "category": "marches",
@@ -18332,7 +18350,16 @@
       },
       "id": "marches-2026-11-30-92bf7d",
       "reasoning": "Sur trois mois, taux euro / dollar bouge d'environ 0.3 % par jour. Partant de 1,0900 dollars, atteindre 1,0900 en 21 jours correspond à cette probabilité, sans supposer de tendance.",
-      "hash": "f4c535147b0a264d"
+      "hash": "f4c535147b0a264d",
+      "result": {
+        "resolved_at": "2026-12-22T14:40:59.802Z",
+        "outcome": "loss",
+        "hit": 0,
+        "actual": 1.0709,
+        "actual_label": "1,0709 dollars",
+        "evidence_url": "https://query1.finance.yahoo.com/v8/finance/chart/EURUSD%3DX?period1=1797199200&period2=1798581600&interval=1d",
+        "measured_at": "2026-12-22T00:00:00.000Z"
+      }
     },
     {
       "category": "economie",
@@ -18407,7 +18434,16 @@
       },
       "id": "economie-2026-11-30-0437aa",
       "reasoning": "Le taux à 30 ans des États-Unis tourne autour de 5,31 %. Au vu de ses variations quotidiennes récentes, atteindre 5,35 % d'ici 21 jours correspond à cette probabilité, sans supposer de tendance.",
-      "hash": "5ace4328bb510d93"
+      "hash": "5ace4328bb510d93",
+      "result": {
+        "resolved_at": "2026-12-22T14:40:59.802Z",
+        "outcome": "win",
+        "hit": 1,
+        "actual": 5.4,
+        "actual_label": "5,40 %",
+        "evidence_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETYX?period1=1797199200&period2=1798581600&interval=1d",
+        "measured_at": "2026-12-21T13:20:00.000Z"
+      }
     },
     {
       "category": "crypto",
