@@ -1,6 +1,6 @@
 {
   "title": "L'Oracle",
-  "updated_at": "2026-12-22T14:41:00.402Z",
+  "updated_at": "2026-12-23T14:28:15.521Z",
   "predictions": [
     {
       "category": "crypto",
@@ -19495,7 +19495,16 @@
       },
       "id": "marches-2026-12-15-a43270",
       "reasoning": "Sur trois mois, CAC 40 bouge d'environ 0.9 % par jour. Partant de 8 250 points, atteindre 8 150 en 7 jours correspond à cette probabilité, sans supposer de tendance.",
-      "hash": "b88900a203c18f1b"
+      "hash": "b88900a203c18f1b",
+      "result": {
+        "resolved_at": "2026-12-23T14:28:15.171Z",
+        "outcome": "win",
+        "hit": 1,
+        "actual": 8350,
+        "actual_label": "8 350 points",
+        "evidence_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EFCHI?period1=1797285600&period2=1798668000&interval=1d",
+        "measured_at": "2026-12-23T08:00:00.000Z"
+      }
     },
     {
       "category": "marches",
@@ -19561,7 +19570,16 @@
       },
       "id": "marches-2026-12-15-7e29b7",
       "reasoning": "Sur trois mois, Nasdaq Composite bouge d'environ 1.8 % par jour. Partant de 23 300 points, atteindre 22 850 en 7 jours correspond à cette probabilité, sans supposer de tendance.",
-      "hash": "fd89952584c698e6"
+      "hash": "fd89952584c698e6",
+      "result": {
+        "resolved_at": "2026-12-23T14:28:15.171Z",
+        "outcome": "win",
+        "hit": 1,
+        "actual": 25017,
+        "actual_label": "25 017 points",
+        "evidence_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?period1=1797285600&period2=1798668000&interval=1d",
+        "measured_at": "2026-12-21T14:30:00.000Z"
+      }
     },
     {
       "category": "marches",
@@ -19627,7 +19645,16 @@
       },
       "id": "marches-2026-12-15-50f64a",
       "reasoning": "Sur trois mois, baril de pétrole WTI bouge d'environ 2.8 % par jour. Partant de 77 dollars, atteindre 75 en 7 jours correspond à cette probabilité, sans supposer de tendance.",
-      "hash": "4a584ec72833d0b7"
+      "hash": "4a584ec72833d0b7",
+      "result": {
+        "resolved_at": "2026-12-23T14:28:15.171Z",
+        "outcome": "win",
+        "hit": 1,
+        "actual": 82,
+        "actual_label": "82 dollars",
+        "evidence_url": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?period1=1797285600&period2=1798668000&interval=1d",
+        "measured_at": "2026-12-23T05:00:00.000Z"
+      }
     },
     {
       "category": "marches",
