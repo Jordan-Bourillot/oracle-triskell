@@ -1,6 +1,6 @@
 {
   "title": "L'Oracle",
-  "updated_at": "2026-12-23T14:28:15.521Z",
+  "updated_at": "2026-12-25T14:22:31.165Z",
   "predictions": [
     {
       "category": "crypto",
@@ -19147,7 +19147,16 @@
       },
       "id": "crypto-2026-12-15-a42ae3",
       "reasoning": "Sur 90 jours, le BTC bouge d'environ 3.1 % par jour. Partant de 45 465 $, atteindre 44 000 $ en 10 jours correspond à cette probabilité selon une marche aléatoire sans tendance supposée.",
-      "hash": "1d737e5b674584ec"
+      "hash": "1d737e5b674584ec",
+      "result": {
+        "resolved_at": "2026-12-25T14:22:25.903Z",
+        "outcome": "win",
+        "hit": 1,
+        "actual": 49201.96,
+        "actual_label": "49 202 $",
+        "evidence_url": "https://api.coingecko.com/api/v3/coins/bitcoin/market_chart/range?vs_currency=usd&from=1798027200&to=1798286400",
+        "measured_at": "2026-12-25T00:00:00.000Z"
+      }
     },
     {
       "category": "crypto",
@@ -19240,7 +19249,16 @@
       },
       "id": "crypto-2026-12-15-6bc9c8",
       "reasoning": "Sur 90 jours, le ETH bouge d'environ 3.2 % par jour. Partant de 1 389 $, atteindre 1 300 $ en 10 jours correspond à cette probabilité selon une marche aléatoire sans tendance supposée.",
-      "hash": "cacb1af3f453c941"
+      "hash": "cacb1af3f453c941",
+      "result": {
+        "resolved_at": "2026-12-25T14:22:25.903Z",
+        "outcome": "win",
+        "hit": 1,
+        "actual": 1560.64,
+        "actual_label": "1 561 $",
+        "evidence_url": "https://api.coingecko.com/api/v3/coins/ethereum/market_chart/range?vs_currency=usd&from=1798027200&to=1798286400",
+        "measured_at": "2026-12-25T00:00:00.000Z"
+      }
     },
     {
       "category": "crypto",
@@ -19271,7 +19289,16 @@
       },
       "id": "crypto-2026-12-15-70af80",
       "reasoning": "Sur 90 jours, le SOL bouge d'environ 3.6 % par jour. Partant de 56 $, atteindre 53 $ en 10 jours correspond à cette probabilité selon une marche aléatoire sans tendance supposée.",
-      "hash": "b99666aae9402df1"
+      "hash": "b99666aae9402df1",
+      "result": {
+        "resolved_at": "2026-12-25T14:22:25.903Z",
+        "outcome": "win",
+        "hit": 1,
+        "actual": 61.21,
+        "actual_label": "61 $",
+        "evidence_url": "https://api.coingecko.com/api/v3/coins/solana/market_chart/range?vs_currency=usd&from=1798027200&to=1798286400",
+        "measured_at": "2026-12-25T00:00:00.000Z"
+      }
     },
     {
       "category": "crypto",
@@ -19970,7 +19997,16 @@
       },
       "id": "meteo-2026-12-21-0b2dc8",
       "reasoning": "Sur 31 scénarios météo, la température max à Paris le 24 decembre 2026 se situe surtout autour de 10 °C (de 8 à 14 °C). La part de scénarios atteignant 9,5 °C donne cette probabilité.",
-      "hash": "84023975731d4485"
+      "hash": "84023975731d4485",
+      "result": {
+        "resolved_at": "2026-12-25T14:22:25.903Z",
+        "outcome": "win",
+        "hit": 1,
+        "actual": 10.4,
+        "actual_label": "10.4 °C",
+        "evidence_url": "https://api.open-meteo.com/v1/forecast?latitude=48.85&longitude=2.35&daily=temperature_2m_max&past_days=10&forecast_days=1&timezone=Europe%2FParis",
+        "measured_at": "2026-12-25T14:22:31.129Z"
+      }
     },
     {
       "category": "meteo",
@@ -20001,7 +20037,16 @@
       },
       "id": "meteo-2026-12-21-379ad8",
       "reasoning": "Sur 31 scénarios météo, la température max à Marseille le 24 decembre 2026 se situe surtout autour de 12 °C (de 11 à 13 °C). La part de scénarios atteignant 12,0 °C donne cette probabilité.",
-      "hash": "7c1d335dd7f523bd"
+      "hash": "7c1d335dd7f523bd",
+      "result": {
+        "resolved_at": "2026-12-25T14:22:25.903Z",
+        "outcome": "win",
+        "hit": 1,
+        "actual": 14.2,
+        "actual_label": "14.2 °C",
+        "evidence_url": "https://api.open-meteo.com/v1/forecast?latitude=43.3&longitude=5.37&daily=temperature_2m_max&past_days=10&forecast_days=1&timezone=Europe%2FParis",
+        "measured_at": "2026-12-25T14:22:31.141Z"
+      }
     },
     {
       "category": "meteo",
@@ -20032,7 +20077,16 @@
       },
       "id": "meteo-2026-12-21-ff85bb",
       "reasoning": "Sur 31 scénarios météo, la température max à Lille le 24 decembre 2026 se situe surtout autour de 11 °C (de 9 à 13 °C). La part de scénarios atteignant 11,0 °C donne cette probabilité.",
-      "hash": "6b35805c3815e467"
+      "hash": "6b35805c3815e467",
+      "result": {
+        "resolved_at": "2026-12-25T14:22:25.903Z",
+        "outcome": "win",
+        "hit": 1,
+        "actual": 12.7,
+        "actual_label": "12.7 °C",
+        "evidence_url": "https://api.open-meteo.com/v1/forecast?latitude=50.63&longitude=3.06&daily=temperature_2m_max&past_days=10&forecast_days=1&timezone=Europe%2FParis",
+        "measured_at": "2026-12-25T14:22:31.153Z"
+      }
     },
     {
       "category": "meteo",
@@ -20063,7 +20117,16 @@
       },
       "id": "meteo-2026-12-21-70a0a5",
       "reasoning": "Sur 31 scénarios météo, la température max à Bordeaux le 24 decembre 2026 se situe surtout autour de 12 °C (de 9 à 13 °C). La part de scénarios atteignant 11,5 °C donne cette probabilité.",
-      "hash": "30211aef7aff1b8d"
+      "hash": "30211aef7aff1b8d",
+      "result": {
+        "resolved_at": "2026-12-25T14:22:25.903Z",
+        "outcome": "win",
+        "hit": 1,
+        "actual": 12.5,
+        "actual_label": "12.5 °C",
+        "evidence_url": "https://api.open-meteo.com/v1/forecast?latitude=44.84&longitude=-0.58&daily=temperature_2m_max&past_days=10&forecast_days=1&timezone=Europe%2FParis",
+        "measured_at": "2026-12-25T14:22:31.165Z"
+      }
     },
     {
       "category": "marches",
