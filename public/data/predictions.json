@@ -1,6 +1,6 @@
 {
   "title": "L'Oracle",
-  "updated_at": "2026-12-26T13:51:16.402Z",
+  "updated_at": "2026-12-28T17:03:53.705Z",
   "predictions": [
     {
       "category": "crypto",
@@ -18514,7 +18514,16 @@
       },
       "id": "crypto-2026-12-07-b8b860",
       "reasoning": "Sur 90 jours, le BTC bouge d'environ 3.0 % par jour. Partant de 47 685 $, atteindre 50 000 $ en 21 jours correspond à cette probabilité selon une marche aléatoire sans tendance supposée.",
-      "hash": "1dcc526070526c93"
+      "hash": "1dcc526070526c93",
+      "result": {
+        "resolved_at": "2026-12-28T17:02:21.530Z",
+        "outcome": "loss",
+        "hit": 0,
+        "actual": 49237.52,
+        "actual_label": "49 238 $",
+        "evidence_url": "https://api.coingecko.com/api/v3/coins/bitcoin/market_chart/range?vs_currency=usd&from=1798286400&to=1798545600",
+        "measured_at": "2026-12-28T00:00:00.000Z"
+      }
     },
     {
       "category": "crypto",
@@ -18545,7 +18554,16 @@
       },
       "id": "crypto-2026-12-07-7e92fd",
       "reasoning": "Sur 90 jours, le ETH bouge d'environ 3.1 % par jour. Partant de 1 456 $, atteindre 1 500 $ en 21 jours correspond à cette probabilité selon une marche aléatoire sans tendance supposée.",
-      "hash": "fec981dbba2d8e9e"
+      "hash": "fec981dbba2d8e9e",
+      "result": {
+        "resolved_at": "2026-12-28T17:02:21.530Z",
+        "outcome": "win",
+        "hit": 1,
+        "actual": 1577.57,
+        "actual_label": "1 578 $",
+        "evidence_url": "https://api.coingecko.com/api/v3/coins/ethereum/market_chart/range?vs_currency=usd&from=1798286400&to=1798545600",
+        "measured_at": "2026-12-28T00:00:00.000Z"
+      }
     },
     {
       "category": "crypto",
@@ -18656,7 +18674,16 @@
       },
       "id": "crypto-2026-12-07-23974c",
       "reasoning": "Sur 90 jours, le SOL bouge d'environ 3.6 % par jour. Partant de 60 $, atteindre 63 $ en 21 jours correspond à cette probabilité selon une marche aléatoire sans tendance supposée.",
-      "hash": "4a29ac7685fa50be"
+      "hash": "4a29ac7685fa50be",
+      "result": {
+        "resolved_at": "2026-12-28T17:02:21.530Z",
+        "outcome": "loss",
+        "hit": 0,
+        "actual": 59.75,
+        "actual_label": "60 $",
+        "evidence_url": "https://api.coingecko.com/api/v3/coins/solana/market_chart/range?vs_currency=usd&from=1798286400&to=1798545600",
+        "measured_at": "2026-12-28T00:00:00.000Z"
+      }
     },
     {
       "category": "meteo",
@@ -20400,6 +20427,580 @@
       "id": "economie-2026-12-21-b4e166",
       "reasoning": "Le taux à 30 ans des États-Unis tourne autour de 5,41 %. Au vu de ses variations quotidiennes récentes, atteindre 5,45 % d'ici 21 jours correspond à cette probabilité, sans supposer de tendance.",
       "hash": "6e11fb6da32a517d"
+    },
+    {
+      "category": "crypto",
+      "statement": "Bitcoin (BTC) vaudra 47 000 $ ou plus le 7 janvier 2027.",
+      "probability": 63,
+      "created_at": "2026-12-28T17:02:26.789Z",
+      "target_date": "2027-01-07",
+      "deadline": "2027-01-07T00:00:00.000Z",
+      "resolution": {
+        "criterion": "Au 7 janvier 2027, le prix du BTC relevé sur CoinGecko est supérieur ou égal à 47 000 $.",
+        "method": "crypto.priceAt",
+        "params": {
+          "id": "bitcoin",
+          "threshold": 47000,
+          "comparator": ">=",
+          "atMs": 1799280000000
+        }
+      },
+      "model": {
+        "name": "Marche aleatoire sans derive sur le log-prix (volatilite 90 jours)",
+        "inputs": {
+          "prix_initial_usd": 48597.19,
+          "volatilite_journaliere": 0.03167,
+          "horizon_jours": 10,
+          "seuil_usd": 47000,
+          "formule": "Phi( ln(S0/K) / (sigma * racine(T)) )"
+        }
+      },
+      "id": "crypto-2026-12-28-730efe",
+      "reasoning": "Sur 90 jours, le BTC bouge d'environ 3.2 % par jour. Partant de 48 597 $, atteindre 47 000 $ en 10 jours correspond à cette probabilité selon une marche aléatoire sans tendance supposée.",
+      "hash": "b96c1bfd9ce27dad"
+    },
+    {
+      "category": "crypto",
+      "statement": "Bitcoin (BTC) vaudra 51 000 $ ou plus le 18 janvier 2027.",
+      "probability": 37,
+      "created_at": "2026-12-28T17:02:26.789Z",
+      "target_date": "2027-01-18",
+      "deadline": "2027-01-18T00:00:00.000Z",
+      "resolution": {
+        "criterion": "Au 18 janvier 2027, le prix du BTC relevé sur CoinGecko est supérieur ou égal à 51 000 $.",
+        "method": "crypto.priceAt",
+        "params": {
+          "id": "bitcoin",
+          "threshold": 51000,
+          "comparator": ">=",
+          "atMs": 1800230400000
+        }
+      },
+      "model": {
+        "name": "Marche aleatoire sans derive sur le log-prix (volatilite 90 jours)",
+        "inputs": {
+          "prix_initial_usd": 48597.19,
+          "volatilite_journaliere": 0.03167,
+          "horizon_jours": 21,
+          "seuil_usd": 51000,
+          "formule": "Phi( ln(S0/K) / (sigma * racine(T)) )"
+        }
+      },
+      "id": "crypto-2026-12-28-6a164b",
+      "reasoning": "Sur 90 jours, le BTC bouge d'environ 3.2 % par jour. Partant de 48 597 $, atteindre 51 000 $ en 21 jours correspond à cette probabilité selon une marche aléatoire sans tendance supposée.",
+      "hash": "615fce93f1cba26d"
+    },
+    {
+      "category": "crypto",
+      "statement": "Ethereum (ETH) vaudra 1 600 $ ou plus le 18 janvier 2027.",
+      "probability": 41,
+      "created_at": "2026-12-28T17:02:26.789Z",
+      "target_date": "2027-01-18",
+      "deadline": "2027-01-18T00:00:00.000Z",
+      "resolution": {
+        "criterion": "Au 18 janvier 2027, le prix du ETH relevé sur CoinGecko est supérieur ou égal à 1 600 $.",
+        "method": "crypto.priceAt",
+        "params": {
+          "id": "ethereum",
+          "threshold": 1600,
+          "comparator": ">=",
+          "atMs": 1800230400000
+        }
+      },
+      "model": {
+        "name": "Marche aleatoire sans derive sur le log-prix (volatilite 90 jours)",
+        "inputs": {
+          "prix_initial_usd": 1546.63,
+          "volatilite_journaliere": 0.03236,
+          "horizon_jours": 21,
+          "seuil_usd": 1600,
+          "formule": "Phi( ln(S0/K) / (sigma * racine(T)) )"
+        }
+      },
+      "id": "crypto-2026-12-28-472a3b",
+      "reasoning": "Sur 90 jours, le ETH bouge d'environ 3.2 % par jour. Partant de 1 547 $, atteindre 1 600 $ en 21 jours correspond à cette probabilité selon une marche aléatoire sans tendance supposée.",
+      "hash": "e35f4ff915d03890"
+    },
+    {
+      "category": "crypto",
+      "statement": "Ethereum (ETH) vaudra 1 500 $ ou plus le 7 janvier 2027.",
+      "probability": 62,
+      "created_at": "2026-12-28T17:02:26.789Z",
+      "target_date": "2027-01-07",
+      "deadline": "2027-01-07T00:00:00.000Z",
+      "resolution": {
+        "criterion": "Au 7 janvier 2027, le prix du ETH relevé sur CoinGecko est supérieur ou égal à 1 500 $.",
+        "method": "crypto.priceAt",
+        "params": {
+          "id": "ethereum",
+          "threshold": 1500,
+          "comparator": ">=",
+          "atMs": 1799280000000
+        }
+      },
+      "model": {
+        "name": "Marche aleatoire sans derive sur le log-prix (volatilite 90 jours)",
+        "inputs": {
+          "prix_initial_usd": 1546.63,
+          "volatilite_journaliere": 0.03236,
+          "horizon_jours": 10,
+          "seuil_usd": 1500,
+          "formule": "Phi( ln(S0/K) / (sigma * racine(T)) )"
+        }
+      },
+      "id": "crypto-2026-12-28-8a03d6",
+      "reasoning": "Sur 90 jours, le ETH bouge d'environ 3.2 % par jour. Partant de 1 547 $, atteindre 1 500 $ en 10 jours correspond à cette probabilité selon une marche aléatoire sans tendance supposée.",
+      "hash": "bdee14390267f2f6"
+    },
+    {
+      "category": "crypto",
+      "statement": "Solana (SOL) vaudra 57 $ ou plus le 7 janvier 2027.",
+      "probability": 63,
+      "created_at": "2026-12-28T17:02:26.789Z",
+      "target_date": "2027-01-07",
+      "deadline": "2027-01-07T00:00:00.000Z",
+      "resolution": {
+        "criterion": "Au 7 janvier 2027, le prix du SOL relevé sur CoinGecko est supérieur ou égal à 57 $.",
+        "method": "crypto.priceAt",
+        "params": {
+          "id": "solana",
+          "threshold": 57,
+          "comparator": ">=",
+          "atMs": 1799280000000
+        }
+      },
+      "model": {
+        "name": "Marche aleatoire sans derive sur le log-prix (volatilite 90 jours)",
+        "inputs": {
+          "prix_initial_usd": 59.11,
+          "volatilite_journaliere": 0.034,
+          "horizon_jours": 10,
+          "seuil_usd": 57,
+          "formule": "Phi( ln(S0/K) / (sigma * racine(T)) )"
+        }
+      },
+      "id": "crypto-2026-12-28-69e28e",
+      "reasoning": "Sur 90 jours, le SOL bouge d'environ 3.4 % par jour. Partant de 59 $, atteindre 57 $ en 10 jours correspond à cette probabilité selon une marche aléatoire sans tendance supposée.",
+      "hash": "c8471dc5336286ee"
+    },
+    {
+      "category": "crypto",
+      "statement": "Solana (SOL) vaudra 62 $ ou plus le 18 janvier 2027.",
+      "probability": 38,
+      "created_at": "2026-12-28T17:02:26.789Z",
+      "target_date": "2027-01-18",
+      "deadline": "2027-01-18T00:00:00.000Z",
+      "resolution": {
+        "criterion": "Au 18 janvier 2027, le prix du SOL relevé sur CoinGecko est supérieur ou égal à 62 $.",
+        "method": "crypto.priceAt",
+        "params": {
+          "id": "solana",
+          "threshold": 62,
+          "comparator": ">=",
+          "atMs": 1800230400000
+        }
+      },
+      "model": {
+        "name": "Marche aleatoire sans derive sur le log-prix (volatilite 90 jours)",
+        "inputs": {
+          "prix_initial_usd": 59.11,
+          "volatilite_journaliere": 0.034,
+          "horizon_jours": 21,
+          "seuil_usd": 62,
+          "formule": "Phi( ln(S0/K) / (sigma * racine(T)) )"
+        }
+      },
+      "id": "crypto-2026-12-28-d6ab14",
+      "reasoning": "Sur 90 jours, le SOL bouge d'environ 3.4 % par jour. Partant de 59 $, atteindre 62 $ en 21 jours correspond à cette probabilité selon une marche aléatoire sans tendance supposée.",
+      "hash": "aff3c6ed232f4a2b"
+    },
+    {
+      "category": "meteo",
+      "statement": "À Paris, la température maximale atteindra 7,5 °C ou plus le 31 decembre 2026.",
+      "probability": 77,
+      "created_at": "2026-12-28T17:02:26.789Z",
+      "target_date": "2026-12-31",
+      "deadline": "2026-12-31T23:30:00.000Z",
+      "resolution": {
+        "criterion": "Le 31 decembre 2026, la température maximale relevée à Paris (Open-Meteo) est supérieure ou égale à 7,5 °C.",
+        "method": "meteo.observedTmax",
+        "params": {
+          "city": "paris",
+          "dateISO": "2026-12-31",
+          "threshold": 7.5,
+          "comparator": ">="
+        }
+      },
+      "model": {
+        "name": "Prevision d'ensemble Open-Meteo (part des scenarios au-dessus du seuil)",
+        "inputs": {
+          "nb_scenarios": 31,
+          "mediane_celsius": 7.9,
+          "min_celsius": 5.9,
+          "max_celsius": 8.7,
+          "seuil_celsius": 7.5
+        }
+      },
+      "id": "meteo-2026-12-28-1724ca",
+      "reasoning": "Sur 31 scénarios météo, la température max à Paris le 31 decembre 2026 se situe surtout autour de 8 °C (de 6 à 9 °C). La part de scénarios atteignant 7,5 °C donne cette probabilité.",
+      "hash": "816d22e0570d365e"
+    },
+    {
+      "category": "meteo",
+      "statement": "À Marseille, la température maximale atteindra 12,0 °C ou plus le 31 decembre 2026.",
+      "probability": 35,
+      "created_at": "2026-12-28T17:02:26.789Z",
+      "target_date": "2026-12-31",
+      "deadline": "2026-12-31T23:30:00.000Z",
+      "resolution": {
+        "criterion": "Le 31 decembre 2026, la température maximale relevée à Marseille (Open-Meteo) est supérieure ou égale à 12,0 °C.",
+        "method": "meteo.observedTmax",
+        "params": {
+          "city": "marseille",
+          "dateISO": "2026-12-31",
+          "threshold": 12,
+          "comparator": ">="
+        }
+      },
+      "model": {
+        "name": "Prevision d'ensemble Open-Meteo (part des scenarios au-dessus du seuil)",
+        "inputs": {
+          "nb_scenarios": 31,
+          "mediane_celsius": 11.8,
+          "min_celsius": 10.6,
+          "max_celsius": 13.3,
+          "seuil_celsius": 12
+        }
+      },
+      "id": "meteo-2026-12-28-b0c556",
+      "reasoning": "Sur 31 scénarios météo, la température max à Marseille le 31 decembre 2026 se situe surtout autour de 12 °C (de 11 à 13 °C). La part de scénarios atteignant 12,0 °C donne cette probabilité.",
+      "hash": "7e8a1e8b8d4eb0e9"
+    },
+    {
+      "category": "meteo",
+      "statement": "À Lille, la température maximale atteindra 7,0 °C ou plus le 31 decembre 2026.",
+      "probability": 65,
+      "created_at": "2026-12-28T17:02:26.789Z",
+      "target_date": "2026-12-31",
+      "deadline": "2026-12-31T23:30:00.000Z",
+      "resolution": {
+        "criterion": "Le 31 decembre 2026, la température maximale relevée à Lille (Open-Meteo) est supérieure ou égale à 7,0 °C.",
+        "method": "meteo.observedTmax",
+        "params": {
+          "city": "lille",
+          "dateISO": "2026-12-31",
+          "threshold": 7,
+          "comparator": ">="
+        }
+      },
+      "model": {
+        "name": "Prevision d'ensemble Open-Meteo (part des scenarios au-dessus du seuil)",
+        "inputs": {
+          "nb_scenarios": 31,
+          "mediane_celsius": 7.2,
+          "min_celsius": 6.1,
+          "max_celsius": 8.2,
+          "seuil_celsius": 7
+        }
+      },
+      "id": "meteo-2026-12-28-364501",
+      "reasoning": "Sur 31 scénarios météo, la température max à Lille le 31 decembre 2026 se situe surtout autour de 7 °C (de 6 à 8 °C). La part de scénarios atteignant 7,0 °C donne cette probabilité.",
+      "hash": "84a6ce37ce212901"
+    },
+    {
+      "category": "meteo",
+      "statement": "À Bordeaux, la température maximale atteindra 10,5 °C ou plus le 31 decembre 2026.",
+      "probability": 52,
+      "created_at": "2026-12-28T17:02:26.789Z",
+      "target_date": "2026-12-31",
+      "deadline": "2026-12-31T23:30:00.000Z",
+      "resolution": {
+        "criterion": "Le 31 decembre 2026, la température maximale relevée à Bordeaux (Open-Meteo) est supérieure ou égale à 10,5 °C.",
+        "method": "meteo.observedTmax",
+        "params": {
+          "city": "bordeaux",
+          "dateISO": "2026-12-31",
+          "threshold": 10.5,
+          "comparator": ">="
+        }
+      },
+      "model": {
+        "name": "Prevision d'ensemble Open-Meteo (part des scenarios au-dessus du seuil)",
+        "inputs": {
+          "nb_scenarios": 31,
+          "mediane_celsius": 10.5,
+          "min_celsius": 7.9,
+          "max_celsius": 11.8,
+          "seuil_celsius": 10.5
+        }
+      },
+      "id": "meteo-2026-12-28-ddeb60",
+      "reasoning": "Sur 31 scénarios météo, la température max à Bordeaux le 31 decembre 2026 se situe surtout autour de 11 °C (de 8 à 12 °C). La part de scénarios atteignant 10,5 °C donne cette probabilité.",
+      "hash": "e855347027cb0d2c"
+    },
+    {
+      "category": "marches",
+      "statement": "Le CAC 40 clôturera à 8 300 points ou plus le 4 janvier 2027.",
+      "probability": 70,
+      "created_at": "2026-12-28T17:02:26.789Z",
+      "target_date": "2027-01-04",
+      "deadline": "2027-01-04T22:00:00.000Z",
+      "resolution": {
+        "criterion": "Au 4 janvier 2027, la clôture du CAC 40 relevée sur Yahoo Finance est supérieure ou égale à 8 300 points.",
+        "method": "markets.priceAt",
+        "params": {
+          "symbol": "^FCHI",
+          "threshold": 8300,
+          "comparator": ">=",
+          "atMs": 1799100000000,
+          "decimals": 0,
+          "unit": "points"
+        }
+      },
+      "model": {
+        "name": "Marche aléatoire sans dérive sur le log-cours (volatilité 3 mois)",
+        "inputs": {
+          "cours_initial": 8401.16,
+          "volatilite_journaliere": 0.00892,
+          "horizon_jours": 7,
+          "seuil": 8300,
+          "formule": "Phi( ln(S0/K) / (sigma * racine(T)) )"
+        }
+      },
+      "id": "marches-2026-12-28-51358e",
+      "reasoning": "Sur trois mois, CAC 40 bouge d'environ 0.9 % par jour. Partant de 8 400 points, atteindre 8 300 en 7 jours correspond à cette probabilité, sans supposer de tendance.",
+      "hash": "267b6a41408674ca"
+    },
+    {
+      "category": "marches",
+      "statement": "Le S&P 500 clôturera à 7 525 points ou plus le 18 janvier 2027.",
+      "probability": 40,
+      "created_at": "2026-12-28T17:02:26.789Z",
+      "target_date": "2027-01-18",
+      "deadline": "2027-01-18T22:00:00.000Z",
+      "resolution": {
+        "criterion": "Au 18 janvier 2027, la clôture du S&P 500 relevée sur Yahoo Finance est supérieure ou égale à 7 525 points.",
+        "method": "markets.priceAt",
+        "params": {
+          "symbol": "^GSPC",
+          "threshold": 7525,
+          "comparator": ">=",
+          "atMs": 1800309600000,
+          "decimals": 0,
+          "unit": "points"
+        }
+      },
+      "model": {
+        "name": "Marche aléatoire sans dérive sur le log-cours (volatilité 3 mois)",
+        "inputs": {
+          "cours_initial": 7404.17,
+          "volatilite_journaliere": 0.01394,
+          "horizon_jours": 21,
+          "seuil": 7525,
+          "formule": "Phi( ln(S0/K) / (sigma * racine(T)) )"
+        }
+      },
+      "id": "marches-2026-12-28-48290e",
+      "reasoning": "Sur trois mois, S&P 500 bouge d'environ 1.4 % par jour. Partant de 7 400 points, atteindre 7 525 en 21 jours correspond à cette probabilité, sans supposer de tendance.",
+      "hash": "24881270ef869ebe"
+    },
+    {
+      "category": "marches",
+      "statement": "Le Nasdaq clôturera à 24 500 points ou plus le 4 janvier 2027.",
+      "probability": 66,
+      "created_at": "2026-12-28T17:02:26.789Z",
+      "target_date": "2027-01-04",
+      "deadline": "2027-01-04T22:00:00.000Z",
+      "resolution": {
+        "criterion": "Au 4 janvier 2027, la clôture du Nasdaq Composite relevée sur Yahoo Finance est supérieure ou égale à 24 500 points.",
+        "method": "markets.priceAt",
+        "params": {
+          "symbol": "^IXIC",
+          "threshold": 24500,
+          "comparator": ">=",
+          "atMs": 1799100000000,
+          "decimals": 0,
+          "unit": "points"
+        }
+      },
+      "model": {
+        "name": "Marche aléatoire sans dérive sur le log-cours (volatilité 3 mois)",
+        "inputs": {
+          "cours_initial": 25013.56,
+          "volatilite_journaliere": 0.019,
+          "horizon_jours": 7,
+          "seuil": 24500,
+          "formule": "Phi( ln(S0/K) / (sigma * racine(T)) )"
+        }
+      },
+      "id": "marches-2026-12-28-6992bd",
+      "reasoning": "Sur trois mois, Nasdaq Composite bouge d'environ 1.9 % par jour. Partant de 25 000 points, atteindre 24 500 en 7 jours correspond à cette probabilité, sans supposer de tendance.",
+      "hash": "aa886f97c95667a5"
+    },
+    {
+      "category": "marches",
+      "statement": "L'once d'or clôturera à 3 680 dollars ou plus le 18 janvier 2027.",
+      "probability": 39,
+      "created_at": "2026-12-28T17:02:26.789Z",
+      "target_date": "2027-01-18",
+      "deadline": "2027-01-18T22:00:00.000Z",
+      "resolution": {
+        "criterion": "Au 18 janvier 2027, la clôture du cours de l'or (once) relevée sur Yahoo Finance est supérieure ou égale à 3 680 dollars.",
+        "method": "markets.priceAt",
+        "params": {
+          "symbol": "GC=F",
+          "threshold": 3680,
+          "comparator": ">=",
+          "atMs": 1800309600000,
+          "decimals": 0,
+          "unit": "dollars"
+        }
+      },
+      "model": {
+        "name": "Marche aléatoire sans dérive sur le log-cours (volatilité 3 mois)",
+        "inputs": {
+          "cours_initial": 3603.9,
+          "volatilite_journaliere": 0.01606,
+          "horizon_jours": 21,
+          "seuil": 3680,
+          "formule": "Phi( ln(S0/K) / (sigma * racine(T)) )"
+        }
+      },
+      "id": "marches-2026-12-28-6c7233",
+      "reasoning": "Sur trois mois, cours de l'or (once) bouge d'environ 1.6 % par jour. Partant de 3 600 dollars, atteindre 3 680 en 21 jours correspond à cette probabilité, sans supposer de tendance.",
+      "hash": "f99d870472fc994c"
+    },
+    {
+      "category": "marches",
+      "statement": "Le baril de pétrole (WTI) clôturera à 77 dollars ou plus le 4 janvier 2027.",
+      "probability": 67,
+      "created_at": "2026-12-28T17:02:26.789Z",
+      "target_date": "2027-01-04",
+      "deadline": "2027-01-04T22:00:00.000Z",
+      "resolution": {
+        "criterion": "Au 4 janvier 2027, la clôture du baril de pétrole WTI relevée sur Yahoo Finance est supérieure ou égale à 77 dollars.",
+        "method": "markets.priceAt",
+        "params": {
+          "symbol": "CL=F",
+          "threshold": 77,
+          "comparator": ">=",
+          "atMs": 1799100000000,
+          "decimals": 0,
+          "unit": "dollars"
+        }
+      },
+      "model": {
+        "name": "Marche aléatoire sans dérive sur le log-cours (volatilité 3 mois)",
+        "inputs": {
+          "cours_initial": 79.6,
+          "volatilite_journaliere": 0.02793,
+          "horizon_jours": 7,
+          "seuil": 77,
+          "formule": "Phi( ln(S0/K) / (sigma * racine(T)) )"
+        }
+      },
+      "id": "marches-2026-12-28-346908",
+      "reasoning": "Sur trois mois, baril de pétrole WTI bouge d'environ 2.8 % par jour. Partant de 80 dollars, atteindre 77 en 7 jours correspond à cette probabilité, sans supposer de tendance.",
+      "hash": "58c4e950fd44cefb"
+    },
+    {
+      "category": "marches",
+      "statement": "L'euro clôturera à 1,0700 dollars ou plus le 18 janvier 2027.",
+      "probability": 44,
+      "created_at": "2026-12-28T17:02:26.789Z",
+      "target_date": "2027-01-18",
+      "deadline": "2027-01-18T22:00:00.000Z",
+      "resolution": {
+        "criterion": "Au 18 janvier 2027, la clôture du taux euro / dollar relevée sur Yahoo Finance est supérieure ou égale à 1,0700 dollars.",
+        "method": "markets.priceAt",
+        "params": {
+          "symbol": "EURUSD=X",
+          "threshold": 1.07,
+          "comparator": ">=",
+          "atMs": 1800309600000,
+          "decimals": 4,
+          "unit": "dollars"
+        }
+      },
+      "model": {
+        "name": "Marche aléatoire sans dérive sur le log-cours (volatilité 3 mois)",
+        "inputs": {
+          "cours_initial": 1.067236,
+          "volatilite_journaliere": 0.0035,
+          "horizon_jours": 21,
+          "seuil": 1.07,
+          "formule": "Phi( ln(S0/K) / (sigma * racine(T)) )"
+        }
+      },
+      "id": "marches-2026-12-28-ce59a5",
+      "reasoning": "Sur trois mois, taux euro / dollar bouge d'environ 0.4 % par jour. Partant de 1,0700 dollars, atteindre 1,0700 en 21 jours correspond à cette probabilité, sans supposer de tendance.",
+      "hash": "667a41b8672c2a35"
+    },
+    {
+      "category": "economie",
+      "statement": "Le taux des obligations américaines à 10 ans clôturera à 4,95 % ou plus le 7 janvier 2027.",
+      "probability": 68,
+      "created_at": "2026-12-28T17:02:26.789Z",
+      "target_date": "2027-01-07",
+      "deadline": "2027-01-07T22:00:00.000Z",
+      "resolution": {
+        "criterion": "Au 7 janvier 2027, le taux à 10 ans des États-Unis relevé sur Yahoo Finance est supérieur ou égal à 4,95 %.",
+        "method": "markets.priceAt",
+        "params": {
+          "symbol": "^TNX",
+          "threshold": 4.95,
+          "comparator": ">=",
+          "atMs": 1799359200000,
+          "decimals": 2,
+          "unit": "%"
+        }
+      },
+      "model": {
+        "name": "Marche aléatoire sur le niveau du taux (volatilité des variations quotidiennes)",
+        "inputs": {
+          "niveau_initial_pct": 5.032,
+          "volatilite_quotidienne": 0.0547,
+          "horizon_jours": 10,
+          "seuil_pct": 4.95,
+          "formule": "Phi( (S0 - K) / (sigma * racine(T)) )"
+        }
+      },
+      "id": "economie-2026-12-28-bb74cf",
+      "reasoning": "Le taux à 10 ans des États-Unis tourne autour de 5,03 %. Au vu de ses variations quotidiennes récentes, atteindre 4,95 % d'ici 10 jours correspond à cette probabilité, sans supposer de tendance.",
+      "hash": "d58615b3eace1b99"
+    },
+    {
+      "category": "economie",
+      "statement": "Le taux des obligations américaines à 30 ans clôturera à 5,50 % ou plus le 18 janvier 2027.",
+      "probability": 39,
+      "created_at": "2026-12-28T17:02:26.789Z",
+      "target_date": "2027-01-18",
+      "deadline": "2027-01-18T22:00:00.000Z",
+      "resolution": {
+        "criterion": "Au 18 janvier 2027, le taux à 30 ans des États-Unis relevé sur Yahoo Finance est supérieur ou égal à 5,50 %.",
+        "method": "markets.priceAt",
+        "params": {
+          "symbol": "^TYX",
+          "threshold": 5.5,
+          "comparator": ">=",
+          "atMs": 1800309600000,
+          "decimals": 2,
+          "unit": "%"
+        }
+      },
+      "model": {
+        "name": "Marche aléatoire sur le niveau du taux (volatilité des variations quotidiennes)",
+        "inputs": {
+          "niveau_initial_pct": 5.439,
+          "volatilite_quotidienne": 0.0461,
+          "horizon_jours": 21,
+          "seuil_pct": 5.5,
+          "formule": "Phi( (S0 - K) / (sigma * racine(T)) )"
+        }
+      },
+      "id": "economie-2026-12-28-1272a8",
+      "reasoning": "Le taux à 30 ans des États-Unis tourne autour de 5,44 %. Au vu de ses variations quotidiennes récentes, atteindre 5,50 % d'ici 21 jours correspond à cette probabilité, sans supposer de tendance.",
+      "hash": "1a286d2b633e389f"
     }
   ]
 }
