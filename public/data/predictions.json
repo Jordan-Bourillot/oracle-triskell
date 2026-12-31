@@ -1,6 +1,6 @@
 {
   "title": "L'Oracle",
-  "updated_at": "2026-12-29T15:29:36.354Z",
+  "updated_at": "2026-12-31T14:57:41.125Z",
   "predictions": [
     {
       "category": "crypto",
@@ -19883,7 +19883,16 @@
       },
       "id": "crypto-2026-12-21-366f28",
       "reasoning": "Sur 90 jours, le BTC bouge d'environ 3.0 % par jour. Partant de 45 184 $, atteindre 44 000 $ en 10 jours correspond à cette probabilité selon une marche aléatoire sans tendance supposée.",
-      "hash": "6d2e22e157316c8e"
+      "hash": "6d2e22e157316c8e",
+      "result": {
+        "resolved_at": "2026-12-31T14:57:36.080Z",
+        "outcome": "win",
+        "hit": 1,
+        "actual": 49962.03,
+        "actual_label": "49 962 $",
+        "evidence_url": "https://api.coingecko.com/api/v3/coins/bitcoin/market_chart/range?vs_currency=usd&from=1798545600&to=1798804800",
+        "measured_at": "2026-12-31T00:00:00.000Z"
+      }
     },
     {
       "category": "crypto",
@@ -19976,7 +19985,16 @@
       },
       "id": "crypto-2026-12-21-f2541d",
       "reasoning": "Sur 90 jours, le ETH bouge d'environ 3.2 % par jour. Partant de 1 480 $, atteindre 1 400 $ en 10 jours correspond à cette probabilité selon une marche aléatoire sans tendance supposée.",
-      "hash": "2c49c2b310f06734"
+      "hash": "2c49c2b310f06734",
+      "result": {
+        "resolved_at": "2026-12-31T14:57:36.080Z",
+        "outcome": "win",
+        "hit": 1,
+        "actual": 1595.58,
+        "actual_label": "1 596 $",
+        "evidence_url": "https://api.coingecko.com/api/v3/coins/ethereum/market_chart/range?vs_currency=usd&from=1798545600&to=1798804800",
+        "measured_at": "2026-12-31T00:00:00.000Z"
+      }
     },
     {
       "category": "crypto",
@@ -20007,7 +20025,16 @@
       },
       "id": "crypto-2026-12-21-fe2813",
       "reasoning": "Sur 90 jours, le SOL bouge d'environ 3.4 % par jour. Partant de 58 $, atteindre 55 $ en 10 jours correspond à cette probabilité selon une marche aléatoire sans tendance supposée.",
-      "hash": "45e82bdab642f041"
+      "hash": "45e82bdab642f041",
+      "result": {
+        "resolved_at": "2026-12-31T14:57:36.080Z",
+        "outcome": "win",
+        "hit": 1,
+        "actual": 60.37,
+        "actual_label": "60 $",
+        "evidence_url": "https://api.coingecko.com/api/v3/coins/solana/market_chart/range?vs_currency=usd&from=1798545600&to=1798804800",
+        "measured_at": "2026-12-31T00:00:00.000Z"
+      }
     },
     {
       "category": "crypto",
