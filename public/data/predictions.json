@@ -1,6 +1,6 @@
 {
   "title": "L'Oracle",
-  "updated_at": "2026-12-31T14:57:41.125Z",
+  "updated_at": "2027-01-01T15:27:05.130Z",
   "predictions": [
     {
       "category": "crypto",
@@ -20483,7 +20483,16 @@
       },
       "id": "economie-2026-12-21-1f278d",
       "reasoning": "Le taux à 10 ans des États-Unis tourne autour de 5,02 %. Au vu de ses variations quotidiennes récentes, atteindre 4,95 % d'ici 10 jours correspond à cette probabilité, sans supposer de tendance.",
-      "hash": "6f4823d08d1eb615"
+      "hash": "6f4823d08d1eb615",
+      "result": {
+        "resolved_at": "2027-01-01T15:27:04.816Z",
+        "outcome": "win",
+        "hit": 1,
+        "actual": 5.2,
+        "actual_label": "5,20 %",
+        "evidence_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?period1=1798063200&period2=1799445600&interval=1d",
+        "measured_at": "2026-12-31T13:20:00.000Z"
+      }
     },
     {
       "category": "economie",
@@ -20733,7 +20742,16 @@
       },
       "id": "meteo-2026-12-28-1724ca",
       "reasoning": "Sur 31 scénarios météo, la température max à Paris le 31 decembre 2026 se situe surtout autour de 8 °C (de 6 à 9 °C). La part de scénarios atteignant 7,5 °C donne cette probabilité.",
-      "hash": "816d22e0570d365e"
+      "hash": "816d22e0570d365e",
+      "result": {
+        "resolved_at": "2027-01-01T15:27:04.816Z",
+        "outcome": "win",
+        "hit": 1,
+        "actual": 8.5,
+        "actual_label": "8.5 °C",
+        "evidence_url": "https://api.open-meteo.com/v1/forecast?latitude=48.85&longitude=2.35&daily=temperature_2m_max&past_days=10&forecast_days=1&timezone=Europe%2FParis",
+        "measured_at": "2027-01-01T15:27:05.078Z"
+      }
     },
     {
       "category": "meteo",
@@ -20764,7 +20782,16 @@
       },
       "id": "meteo-2026-12-28-b0c556",
       "reasoning": "Sur 31 scénarios météo, la température max à Marseille le 31 decembre 2026 se situe surtout autour de 12 °C (de 11 à 13 °C). La part de scénarios atteignant 12,0 °C donne cette probabilité.",
-      "hash": "7e8a1e8b8d4eb0e9"
+      "hash": "7e8a1e8b8d4eb0e9",
+      "result": {
+        "resolved_at": "2027-01-01T15:27:04.816Z",
+        "outcome": "win",
+        "hit": 1,
+        "actual": 14.1,
+        "actual_label": "14.1 °C",
+        "evidence_url": "https://api.open-meteo.com/v1/forecast?latitude=43.3&longitude=5.37&daily=temperature_2m_max&past_days=10&forecast_days=1&timezone=Europe%2FParis",
+        "measured_at": "2027-01-01T15:27:05.095Z"
+      }
     },
     {
       "category": "meteo",
@@ -20795,7 +20822,16 @@
       },
       "id": "meteo-2026-12-28-364501",
       "reasoning": "Sur 31 scénarios météo, la température max à Lille le 31 decembre 2026 se situe surtout autour de 7 °C (de 6 à 8 °C). La part de scénarios atteignant 7,0 °C donne cette probabilité.",
-      "hash": "84a6ce37ce212901"
+      "hash": "84a6ce37ce212901",
+      "result": {
+        "resolved_at": "2027-01-01T15:27:04.816Z",
+        "outcome": "win",
+        "hit": 1,
+        "actual": 7.6,
+        "actual_label": "7.6 °C",
+        "evidence_url": "https://api.open-meteo.com/v1/forecast?latitude=50.63&longitude=3.06&daily=temperature_2m_max&past_days=10&forecast_days=1&timezone=Europe%2FParis",
+        "measured_at": "2027-01-01T15:27:05.113Z"
+      }
     },
     {
       "category": "meteo",
@@ -20826,7 +20862,16 @@
       },
       "id": "meteo-2026-12-28-ddeb60",
       "reasoning": "Sur 31 scénarios météo, la température max à Bordeaux le 31 decembre 2026 se situe surtout autour de 11 °C (de 8 à 12 °C). La part de scénarios atteignant 10,5 °C donne cette probabilité.",
-      "hash": "e855347027cb0d2c"
+      "hash": "e855347027cb0d2c",
+      "result": {
+        "resolved_at": "2027-01-01T15:27:04.816Z",
+        "outcome": "win",
+        "hit": 1,
+        "actual": 10.7,
+        "actual_label": "10.7 °C",
+        "evidence_url": "https://api.open-meteo.com/v1/forecast?latitude=44.84&longitude=-0.58&daily=temperature_2m_max&past_days=10&forecast_days=1&timezone=Europe%2FParis",
+        "measured_at": "2027-01-01T15:27:05.130Z"
+      }
     },
     {
       "category": "marches",
